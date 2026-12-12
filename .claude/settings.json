@@ -5,10 +5,17 @@
         "source": "github",
         "repo": "anthropics/skills"
       }
+    },
+    "emilkowalski": {
+      "source": {
+        "source": "github",
+        "repo": "emilkowalski/skill"
+      }
     }
   },
   "enabledPlugins": {
     "document-skills@anthropic-agent-skills": true,
-    "example-skills@anthropic-agent-skills": true
+    "example-skills@anthropic-agent-skills": true,
+    "emil@emilkowalski": true
   }
 }
